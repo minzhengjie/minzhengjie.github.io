@@ -5,7 +5,7 @@ permalink: /
 subtitle: University of Michigan · Shanghai Jiao Tong University
 profile:
   align: right
-  image:
+  image: zhengjie-min.webp
   more_info:
 selected_papers: false
 social: true
@@ -15,25 +15,54 @@ latest_posts:
   enabled: false
 ---
 
-Hi, I'm Zhengjie. I'm a dual-degree undergraduate studying computer science at the University of Michigan and mechanical engineering at Shanghai Jiao Tong University.
+<style>
+  .profile picture {
+    display: block;
+    aspect-ratio: 1;
+    overflow: hidden;
+    border-radius: 0.25rem;
+  }
 
-I'm interested in theoretical computer science, especially graph algorithms, parameterized algorithms, combinatorial optimization, matroids, and combinatorics. I'm also interested in computational complexity and cryptography.
+  .profile picture img {
+    height: 100%;
+    object-fit: cover;
+    object-position: 40% center;
+    transform: scale(1.57);
+    transform-origin: 50% 42%;
+  }
+
+  @media (max-width: 575px) {
+    .profile picture {
+      max-width: 16rem;
+      margin-inline: auto;
+    }
+  }
+</style>
+
+I'm a dual-degree undergraduate studying computer science at the University of Michigan and mechanical engineering at Shanghai Jiao Tong University.
+
+My main interests are graph algorithms, parameterized algorithms, and combinatorial optimization. I like questions where a graph's structure can help us design a faster algorithm. I'm also interested in matroids, combinatorics, computational complexity, and cryptography.
 
 ## Research projects
 
 **Connectivity oracles under edge failures** · June 2026–present  
-Research discussions with Thatchaphol Saranurak, University of Michigan. A write-up is available upon request.
+I study how to update a data structure after a batch of edge failures so it can still answer connectivity queries quickly. This work grew out of discussions with [Thatchaphol Saranurak](https://sites.google.com/site/thsaranurak/). A write-up is available upon request.
 
 **Metric minimum-cost perfect matching** · January 2026–present  
-Research discussions with Seth Pettie, University of Michigan. I have investigated potential obstructions to odd-blossom extraction involving odd cuts and all-pairs distances, and explored a possible approximation approach.
+I have been exploring approximation algorithms for this problem through discussions with [Seth Pettie](https://web.eecs.umich.edu/~pettie/). One question I have investigated is how odd cuts and distances in the graph affect which odd sets a fractional matching must account for.
+
+## Teaching
+
+**Linear algebra** · Teaching assistant, University of Michigan<br>
+I led recitations and office hours and graded assignments and exams.
 
 ## Selected course projects
 
 **Robust pseudorandom generation** · Advanced Cryptography, October 2026  
 Analyzed the Barak–Halevi generator and studied robustness and refresh-input privacy after state exposure. Course instructor: Christopher Peikert.
 
-**Randomized k-Path algorithms** · Parameterized Algorithms, December 2025  
-Studied a random-walk algorithm for k-Path and proved a high-probability polynomial-time guarantee under a condition on average degree. Course instructor: Euiwoong Lee.
+**Randomized *k*-Path algorithms** · Parameterized Algorithms, December 2025<br>
+I studied when a simple random walk can find a path through *k* distinct vertices and proved a polynomial-time guarantee for graphs with sufficiently high average degree. Course instructor: Euiwoong Lee.
 
 ## Education
 
