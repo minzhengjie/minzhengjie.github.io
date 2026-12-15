@@ -1,0 +1,44 @@
+<style>
+  .post article :is(h2, h3)[id] { scroll-margin-top: 5rem; }
+  .post article h2 { font-size: 1.55rem; font-weight: 400; margin: 1.7rem 0 .8rem; }
+  .post article h3 { font-size: 1.16rem; font-weight: 500; margin: 1.25rem 0 .35rem; }
+  .post article p { line-height: 1.55; }
+  .post article { padding-bottom: 1.5rem; }
+  .profile picture {
+    display: block;
+    aspect-ratio: 1;
+    overflow: hidden;
+    border-radius: .25rem;
+  }
+  .profile picture img {
+    height: 100%;
+    object-fit: cover;
+    object-position: 40% center;
+    transform: scale(1.57);
+    transform-origin: 50% 42%;
+  }
+  .academic-contact { display: flex; flex-wrap: wrap; gap: .45rem 1.25rem; padding-bottom: .25rem; }
+  .academic-contact a { white-space: nowrap; font-weight: 400; }
+  .academic-contact i { margin-right: .38rem; }
+  .research-pair { clear: both; display: flow-root; }
+  .research-item { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1.6rem; align-items: center;
+    padding: 1rem 0; border-top: 1px solid var(--global-divider-color); }
+  .research-item:last-child { border-bottom: 1px solid var(--global-divider-color); }
+  .post article .research-item h3 { margin: 0 0 .35rem; }
+  .research-item p { margin: 0; }
+  .graph-sketch { width: 100%; display: block; }
+  .graph-sketch .edges, .graph-sketch .failed { stroke: currentColor; opacity: .4; stroke-width: 1.6; }
+  .graph-sketch .failed { stroke-dasharray: 3 5; }
+  .graph-sketch .marks { stroke: currentColor; stroke-width: 2; }
+  .graph-sketch .chosen { stroke: var(--global-theme-color); stroke-width: 3.6; }
+  .graph-sketch .vertices { fill: currentColor; }
+  .graph-sketch .endpoints { fill: var(--global-theme-color); }
+  .post article .course-meta { margin: .25rem 0 .5rem; font-size: .93rem; font-weight: 400; opacity: .8; }
+  @media (max-width: 575px) {
+    .profile picture { max-width: 14rem; margin-inline: auto; }
+    .profile.float-right { margin-left: 0; }
+    .research-item { grid-template-columns: 5rem 1fr; gap: .9rem; align-items: start; }
+    .graph-sketch { margin-top: .25rem; }
+    .academic-contact { column-gap: .8rem; }
+  }
+</style>
