@@ -1,0 +1,11 @@
+<svg viewBox="0 0 144 86" class="graph-sketch" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Two failed edges leave a path between the highlighted vertices along the bottom of the graph.">
+  <path class="edges" d="M10 42 38 10 60 49 10 42M38 10 47 76M94 9 134 39 102 74 94 9"/>
+  <path class="failed" d="M38 10 94 9M60 49 94 9"/>
+  <path class="marks" d="M62 5 70 14M70 5 62 14M73 25 81 33M81 25 73 33"/>
+  <path class="chosen" d="M10 42 47 76 60 49 102 74 134 39"/>
+  <g class="vertices">
+    <circle cx="38" cy="10" r="4"/><circle cx="94" cy="9" r="4"/>
+    <circle cx="47" cy="76" r="4"/><circle cx="60" cy="49" r="4"/><circle cx="102" cy="74" r="4"/>
+  </g>
+  <g class="endpoints"><circle cx="10" cy="42" r="6"/><circle cx="134" cy="39" r="6"/></g>
+</svg>

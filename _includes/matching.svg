@@ -1,0 +1,9 @@
+<svg viewBox="0 0 144 86" class="graph-sketch" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Three highlighted edges pair all six vertices. One pair crosses between the two triangles.">
+  <path class="edges" d="M12 12 55 43 12 74M132 12 89 43 132 74M12 12H132M12 74H132"/>
+  <path class="chosen" d="M12 12V74M55 43H89M132 12V74"/>
+  <g class="endpoints">
+    <circle cx="12" cy="12" r="5"/><circle cx="12" cy="74" r="5"/>
+    <circle cx="55" cy="43" r="5"/><circle cx="89" cy="43" r="5"/>
+    <circle cx="132" cy="12" r="5"/><circle cx="132" cy="74" r="5"/>
+  </g>
+</svg>
