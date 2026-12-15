@@ -13,6 +13,7 @@ nav_order: 3
 ## Theory
 
 ### A random walk for *k*-Path
+
 {: #k-path }
 
 Parameterized Algorithms · University of Michigan · Fall 2025
@@ -21,6 +22,7 @@ Parameterized Algorithms · University of Michigan · Fall 2025
 In [Euiwoong Lee](https://web.eecs.umich.edu/~euiwoong/)'s course, I asked whether a random walk that picks a neighbor uniformly at every step could find a path through *k* distinct vertices. I initially hoped for a fixed-parameter algorithm. By analyzing the walk as a Markov chain, I showed that it succeeds with constant probability in polynomial time when the graph's average degree exceeds 6<em>k</em><sup>3</sup>.
 
 ### Robust pseudorandom generation
+
 {: #randomness }
 
 Advanced Cryptography · University of Michigan · Fall 2026
@@ -64,7 +66,7 @@ In Soul Symphony, you compose the music that moves the platforms. If a jump look
 
 ### Mobius
 
-Shanghai Jiao Tong University · Summer 2024 · Midterm project
+Elm · Shanghai Jiao Tong University · Summer 2024 · Midterm project
 {: .course-meta }
 
 Our team built a brick-breaking game in which the ball can only break bricks of its own color. To change its color, you have to bounce it through a portal. The portals move more frequently as the levels get harder. I composed the music and designed all the sound effects for Mobius.
