@@ -30,4 +30,4 @@ A small example illustrates one difficulty. Imagine two triangles joined by a si
 
 The same argument applies to any odd set of vertices. I've been trying to understand how to identify the odd sets that matter for a good approximation without computing all the pairwise distances.
 
-For earlier work on randomized algorithms and cryptography, see my [course projects](/projects/#theory).
+For course projects on randomized algorithms and cryptography, see my [course projects](/projects/#theory).

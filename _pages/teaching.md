@@ -9,6 +9,7 @@ nav_order: 2
 {% include academic-style.html %}
 
 ## University of Michigan
+
 {: #michigan }
 
 **Course grader** · Ann Arbor
@@ -18,7 +19,8 @@ nav_order: 2
 
 I grade written assignments and give feedback on proofs and algorithms. When a solution differs from the one we expected, I work with the rest of the course staff to decide how the rubric should apply.
 
-## UM–SJTU Joint Institute / Global College
+## UM-SJTU Joint Institute / Global College
+
 {: #shanghai }
 
 **Teaching assistant** · Shanghai Jiao Tong University · May 2024 – August 2025
