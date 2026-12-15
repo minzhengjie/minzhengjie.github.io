@@ -25,7 +25,7 @@ In [Euiwoong Lee](https://web.eecs.umich.edu/~euiwoong/)'s course, I asked wheth
 
 {: #randomness }
 
-*Advanced Cryptography* Midterm Project (Investigation) · University of Michigan · Fall 2026
+*Advanced Cryptography* Investigation 1 · University of Michigan · Fall 2026
 {: .course-meta }
 
 If someone learns the internal state of a pseudorandom generator, fresh randomness can help it recover. Does that also protect the privacy of the fresh input? I studied this question for the Barak-Halevi generator in [Chris Peikert](https://web.eecs.umich.edu/~cpeikert/index.html)'s course. I constructed an example in which a generator satisfies the usual definition of pseudorandomness while revealing one bit of its seed.
