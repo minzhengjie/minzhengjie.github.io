@@ -50,4 +50,4 @@ I grade for [EECS 376](/teaching/#michigan) at Michigan. Before moving to Ann Ar
 
 I've been competing in programming contests since high school. I represented Michigan on the team *Leaders and Best* at the [2025 ICPC East Central Regional](https://www.cs.cmu.edu/~yangp/icpc/20251109NAEast25.pdf#page=3). In Shanghai, I directed TechJI, the technology department of the [Joint Institute Student Union](https://gc.sjtu.edu.cn/campus-life/student-organizations/ji-student-union/).
 
-At Michigan, five classmates and I built a [search engine](/projects/#the-ranking-hat). At the Joint Institute, I composed the background music for [Mobius](/projects/#mobius). For our next game, [Soul Symphony](/projects/#soul-symphony), we let the player write the music that moves the platforms.
+At Michigan, five classmates and I built a [search engine](/projects/#the-ranking-hat). At the Joint Institute, I made all the music and sound effects for two games, [Mobius](/projects/#mobius) and [Soul Symphony](/projects/#soul-symphony). In Soul Symphony, players can arrange the notes themselves to move the platforms.

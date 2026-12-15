@@ -58,7 +58,7 @@ For my final project, I studied how Bitcoin transactions are represented and ver
 Elm · Shanghai Jiao Tong University · Summer 2024 · Final project
 {: .course-meta }
 
-In Soul Symphony, you compose the music that moves the platforms. If a jump looks impossible, you can open the music editor and change the rhythm to bring the next platform within reach. I used Keyscape to provide sounds for the game.
+In Soul Symphony, you compose the music that moves the platforms. If a jump looks impossible, you can open the music editor and change the rhythm to bring the next platform within reach. I created all the game's audio, from the notes in the editor to the background music and sound effects.
 
 [Play Soul Symphony](https://focs.gc.sjtu.edu.cn/silverfocs/demo/2024/p2team12/) · [Project slides (PDF)](https://focs.gc.sjtu.edu.cn/silverfocs/demo/2024/p2team12/doc/booklet.pdf)
 
@@ -67,7 +67,7 @@ In Soul Symphony, you compose the music that moves the platforms. If a jump look
 Shanghai Jiao Tong University · Summer 2024 · Midterm project
 {: .course-meta }
 
-Our team built a brick-breaking game in which the ball can only break bricks of its own color. To change its color, you have to bounce it through a portal. The portals move more frequently as the levels get harder. I composed the background music for Mobius.
+Our team built a brick-breaking game in which the ball can only break bricks of its own color. To change its color, you have to bounce it through a portal. The portals move more frequently as the levels get harder. I composed the music and designed all the sound effects for Mobius.
 
 [Play Mobius](https://focs.gc.sjtu.edu.cn/silverfocs/demo/2024/p1team12/) · [Project slides (PDF)](https://focs.gc.sjtu.edu.cn/silverfocs/demo/2024/p1team12/doc/booklet.pdf)
 
