@@ -55,10 +55,21 @@ For my final project, I studied how Bitcoin transactions are represented and ver
 
 ### Soul Symphony
 
-Elm · Shanghai Jiao Tong University · Summer 2024
+Elm · Shanghai Jiao Tong University · Summer 2024 · Final project
 {: .course-meta }
 
-Our team built a browser game in which the player composes a short piece of music to move the platforms. Getting across a gap means working out both where to jump and what rhythm will put the next platform under your feet.
+In Soul Symphony, you compose the music that moves the platforms. If a jump looks impossible, you can open the music editor and change the rhythm to bring the next platform within reach. I used Keyscape to provide sounds for the game.
+
+[Play Soul Symphony](https://focs.gc.sjtu.edu.cn/silverfocs/demo/2024/p2team12/) · [Project slides (PDF)](https://focs.gc.sjtu.edu.cn/silverfocs/demo/2024/p2team12/doc/booklet.pdf)
+
+### Mobius
+
+Shanghai Jiao Tong University · Summer 2024 · Midterm project
+{: .course-meta }
+
+Our team built a brick-breaking game in which the ball can only break bricks of its own color. To change its color, you have to bounce it through a portal. The portals move more frequently as the levels get harder. I composed the background music for Mobius.
+
+[Play Mobius](https://focs.gc.sjtu.edu.cn/silverfocs/demo/2024/p1team12/) · [Project slides (PDF)](https://focs.gc.sjtu.edu.cn/silverfocs/demo/2024/p1team12/doc/booklet.pdf)
 
 ### OneCard
 
