@@ -30,6 +30,15 @@ In [Euiwoong Lee](https://web.eecs.umich.edu/~euiwoong/)'s course, I asked wheth
 
 If someone learns the internal state of a pseudorandom generator, fresh randomness can help it recover. Does that also protect the privacy of the fresh input? I studied this question for the Barak-Halevi generator in [Chris Peikert](https://web.eecs.umich.edu/~cpeikert/index.html)'s course. I constructed an example in which a generator satisfies the usual definition of pseudorandomness while revealing one bit of its seed.
 
+### Signer anonymity with ring signatures
+
+{: #ring-signatures }
+
+*Advanced Cryptography* Investigation 2 · University of Michigan · Fall 2026
+{: .course-meta }
+
+A ring signature lets a journalist verify that someone in a group signed a report without learning who. I studied which random choices in the construction by Rivest, Shamir, and Tauman are essential for anonymity. I also asked whether two signatures on the same report give the journalist evidence of two distinct sources. For a fixed group, I showed that one member signing twice produces the same distribution of signatures as two members each signing once.
+
 ## Software
 
 ### The Ranking Hat
